@@ -1,0 +1,22 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Приветствуем на нашем сайте!</h1>
+    <p>Текущее время: @DateTime.Now.ToLongTimeString()</p>
+    <hr />
+    <p class="FullDateNow">Текущая дата и время: @DateTime.Now</p>
+    <hr />
+    <p class="DayOfYear">Текущий день в году: @DateTime.Now.DayOfYear</p>
+    <hr />
+    <p class="DayOfWeek">Текущий день недели: @DateTime.Now.DayOfWeek</p>
+    @{
+        Random rand = new Random();
+        int perem = rand.Next(-100, 100);
+    }
+    <hr />
+    <p class="randPerem">Рандомная переменная в интервале от -100 до 100: @perem</p>
+</div>
